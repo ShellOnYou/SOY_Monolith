@@ -9,8 +9,6 @@
   "scripts": {
     "start": "node index.js",
     "start-watch": "nodemon index.js",
-    "lint": "eslint index.js server.js controller --ext .js ",
-    "lint-fix": "eslint index.js server.js controller --ext .js --fix",
     "test": "NODE_ENV=test APP_ENV=test jest",
     "test-watch": "NODE_ENV=testjest --watch",
     "check-license": "license-check-and-add check -f ../license-notice.config.json",
@@ -52,9 +50,6 @@
     "swagger-ui-express": "^4.1.6"
   },
   "devDependencies": {
-    "eslint": "^6.7.2",
-    "eslint-auto-fix": "^1.0.1",
-    "eslint-config-jquery": "^2.0.0",
     "jest": "^29.7.0",
     "nodemon": "^2.0.2",
     "supertest": "^4.0.2"
