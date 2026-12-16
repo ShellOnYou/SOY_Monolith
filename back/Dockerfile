@@ -1,10 +1,10 @@
 
-FROM node:14
+FROM node:20
 
 WORKDIR /usr/src/app
 
-RUN set -x && apt-get update && apt-get install -y python-pip
-RUN set -x && pip install psycopg2-binary
+# python3 + /usr/bin/python alias (utilisé par python-shell); psycopg2 n'est pas utilisé par le code
+RUN set -x && apt-get update && apt-get install -y python3 python-is-python3
 
 
 COPY package.json package.json
